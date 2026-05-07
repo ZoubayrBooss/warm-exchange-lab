@@ -276,6 +276,26 @@ function Index() {
                 decimals={0}
                 onChange={setCmin}
               />
+              <div className="grid grid-cols-2 gap-3 rounded-lg border border-border bg-muted/40 p-3">
+                <div>
+                  <div className="text-[10px] uppercase tracking-wider text-muted-foreground">
+                    UA = NTU · C_min
+                  </div>
+                  <div className="font-mono text-lg font-semibold tabular-nums text-foreground">
+                    {(NTU * Cmin).toFixed(1)}{" "}
+                    <span className="text-xs font-normal text-muted-foreground">W/K</span>
+                  </div>
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase tracking-wider text-muted-foreground">
+                    C_max = C_min / C*
+                  </div>
+                  <div className="font-mono text-lg font-semibold tabular-nums text-foreground">
+                    {(Cmin / Cr).toFixed(1)}{" "}
+                    <span className="text-xs font-normal text-muted-foreground">W/K</span>
+                  </div>
+                </div>
+              </div>
             </CardContent>
           </Card>
 
